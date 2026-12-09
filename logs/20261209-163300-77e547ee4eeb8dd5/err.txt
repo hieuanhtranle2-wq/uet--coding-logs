@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-k3ped_4g\main.py", line 8
+    sorted b
+           ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-fsd6mjbx\main.py", line 8
+    sorted b
+           ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-9fhy7oos\main.py", line 8
+    sorted b
+           ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-op_2bidm\main.py", line 8
+    sorted b
+           ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-37j88gtp\main.py", line 8
+    sorted b
+           ^
+SyntaxError: invalid syntax

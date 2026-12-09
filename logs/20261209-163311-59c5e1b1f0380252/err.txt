@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-auxftisc\main.py", line 7, in <module>
+    b = b.append(a[i] +a[j])
+        ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-0iwcaryx\main.py", line 7, in <module>
+    b = b.append(a[i] +a[j])
+        ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-jzaspvq5\main.py", line 7, in <module>
+    b = b.append(a[i] +a[j])
+        ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-pjsmkekp\main.py", line 7, in <module>
+    b = b.append(a[i] +a[j])
+        ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'

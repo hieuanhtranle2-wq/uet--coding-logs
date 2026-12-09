@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-dxcr4zw3\main.py", line 6
+    print(min c.value())
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-kdfcb346\main.py", line 6
+    print(min c.value())
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-kc91b548\main.py", line 6
+    print(min c.value())
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-frkbgh52\main.py", line 6
+    print(min c.value())
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-y10obpmv\main.py", line 6
+    print(min c.value())
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
