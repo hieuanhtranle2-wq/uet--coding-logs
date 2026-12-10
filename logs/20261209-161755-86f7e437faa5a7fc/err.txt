@@ -23,3 +23,28 @@ Traceback (most recent call last):
   File "C:\Users\htc\AppData\Local\Temp\py-run-nmgwwxzl\main.py", line 1, in <module>
     a
 NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-98g6b2a4\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-9h_9jktw\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-8v6f81ba\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-d0cja9m_\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-fkb8df5l\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined

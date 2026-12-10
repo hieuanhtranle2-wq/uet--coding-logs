@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-90qda4c2\main.py", line 2
+    b {}
+      ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-zj9fo1vg\main.py", line 2
+    b {}
+      ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-q_pvnbqo\main.py", line 2
+    b {}
+      ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-cxsyju8o\main.py", line 2
+    b {}
+      ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-ut2hwsop\main.py", line 2
+    b {}
+      ^
+SyntaxError: invalid syntax

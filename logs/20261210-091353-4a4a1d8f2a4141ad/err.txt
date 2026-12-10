@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-ky_prvea\main.py", line 6, in <module>
+    if int(a[i +1]) > k:
+                      ^
+NameError: name 'k' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-47v3anao\main.py", line 6, in <module>
+    if int(a[i +1]) > k:
+                      ^
+NameError: name 'k' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-7k7h_xos\main.py", line 6, in <module>
+    if int(a[i +1]) > k:
+                      ^
+NameError: name 'k' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-kcarovn7\main.py", line 6, in <module>
+    if int(a[i +1]) > k:
+                      ^
+NameError: name 'k' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-j_0mm4ev\main.py", line 6, in <module>
+    if int(a[i +1]) > k:
+                      ^
+NameError: name 'k' is not defined

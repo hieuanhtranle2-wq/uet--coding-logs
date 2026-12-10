@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-7umx922d\main.py", line 4, in <module>
+    if a[i] > a[i -1] and a[i] > a[i +1]:
+                                 ~^^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-cs_82f1l\main.py", line 4, in <module>
+    if a[i] > a[i -1] and a[i] > a[i +1]:
+       ~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-3phh7dam\main.py", line 4, in <module>
+    if a[i] > a[i -1] and a[i] > a[i +1]:
+       ~^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\htc\AppData\Local\Temp\py-run-7nkwsru5\main.py", line 4, in <module>
+    if a[i] > a[i -1] and a[i] > a[i +1]:
+       ~^^^
+IndexError: list index out of range

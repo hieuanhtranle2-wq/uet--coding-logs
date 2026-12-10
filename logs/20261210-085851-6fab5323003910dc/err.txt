@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-u9zn8zx9\main.py", line 5
+    if i in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-kaohd3qb\main.py", line 5
+    if i in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-dq8jm9ws\main.py", line 5
+    if i in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-9ob2i4de\main.py", line 5
+    if i in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\htc\AppData\Local\Temp\py-run-5ayg4kt5\main.py", line 5
+    if i in b and not in c:
+                      ^^
+SyntaxError: invalid syntax
